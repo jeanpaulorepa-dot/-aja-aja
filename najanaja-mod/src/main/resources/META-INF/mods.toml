@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="najanaja"
+version="1.0.0"
+displayName="Aldeano Naja Naja"
+description="Mod troll de aldeanos: un aldeano naja naja que contamina los tratos de los demas con objetos al azar, y al morir sube los precios 3 dias."
+authors="Fan mod"
+
+[[dependencies.najanaja]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.najanaja]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

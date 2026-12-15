@@ -1,0 +1,12 @@
+{
+  "message.najanaja.is_naja": "Este aldeano es ñaja ñaja.",
+  "message.najanaja.infected": "Este aldeano tiene los tratos contaminados.",
+  "message.najanaja.normal": "Este aldeano parece normal.",
+  "message.najanaja.hike_start": "¡Murió el aldeano ñaja ñaja! Los aldeanos te cobrarán de más durante 3 días.",
+  "message.najanaja.hike_active": "Los aldeanos te están cobrando de más...",
+  "command.najanaja.spawned": "Aldeano ñaja ñaja generado.",
+  "command.najanaja.infected": "%s aldeanos contaminados.",
+  "command.najanaja.restored": "%s aldeanos restaurados.",
+  "command.najanaja.hike_on": "Alza de precios activada por 3 días.",
+  "command.najanaja.hike_off": "Alza de precios desactivada."
+}

@@ -1,0 +1,12 @@
+{
+  "message.najanaja.is_naja": "This villager is ñaja ñaja.",
+  "message.najanaja.infected": "This villager's trades are contaminated.",
+  "message.najanaja.normal": "This villager looks normal.",
+  "message.najanaja.hike_start": "The ñaja ñaja villager died! Villagers will overcharge you for 3 days.",
+  "message.najanaja.hike_active": "Villagers are overcharging you...",
+  "command.najanaja.spawned": "Ñaja ñaja villager spawned.",
+  "command.najanaja.infected": "%s villagers contaminated.",
+  "command.najanaja.restored": "%s villagers restored.",
+  "command.najanaja.hike_on": "Price hike enabled for 3 days.",
+  "command.najanaja.hike_off": "Price hike disabled."
+}
